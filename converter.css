@@ -1,0 +1,34 @@
+html {
+    background: rgb(243, 243, 243);
+    font-family: system-ui, sans-serif;
+    font-size: 15pt;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    height: 100%;
+}
+
+#converter {
+    width: 15rem;
+    padding: 2rem;
+    border-radius: .5rem;
+    box-shadow: 0 0 2rem #0001;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+}
+
+#converter input, #converter select {
+    width: 10rem;
+    font-size: inherit;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#output-temp {
+    font-size: 2rem;
+    font-weight: bold;
+}
